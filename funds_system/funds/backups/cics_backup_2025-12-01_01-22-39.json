@@ -1,0 +1,355 @@
+{
+    "metadata": {
+        "system": "CICS Funds Management",
+        "backup_date": "2025-12-01 01:22:39",
+        "backup_timestamp": 1764548559,
+        "performed_by": {
+            "user_id": "2",
+            "full_name": "cherry"
+        },
+        "system_info": {
+            "php_version": "8.2.12",
+            "mysql_version": "10.4.32-MariaDB",
+            "server_software": "Apache\/2.4.58 (Win64) OpenSSL\/3.1.3 PHP\/8.2.12"
+        }
+    },
+    "database": {
+        "users": {
+            "record_count": 2,
+            "data": [
+                {
+                    "id": "1",
+                    "full_name": "Admin User",
+                    "username": "admin",
+                    "password": "$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC\/.og\/at2.uheWG\/igi",
+                    "role": "admin",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "2",
+                    "full_name": "cherry",
+                    "username": "cherry@gmail.com",
+                    "password": "$2y$10$au.fAcj70LBIHis8As4eI.xlCcJwxMqz6cpPMhYkoibgj0PE115eW",
+                    "role": "admin",
+                    "created_at": "2025-11-29 22:15:30"
+                }
+            ]
+        },
+        "collections": {
+            "record_count": 6,
+            "data": [
+                {
+                    "id": "1",
+                    "contributor_name": "Juan Dela Cruz",
+                    "amount": "500.00",
+                    "date": "2024-11-01",
+                    "description": "Monthly contribution",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "2",
+                    "contributor_name": "Maria Santos",
+                    "amount": "500.00",
+                    "date": "2024-11-01",
+                    "description": "Monthly contribution",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "3",
+                    "contributor_name": "Pedro Reyes",
+                    "amount": "500.00",
+                    "date": "2024-11-05",
+                    "description": "Monthly contribution",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "4",
+                    "contributor_name": "Anna Garcia",
+                    "amount": "500.00",
+                    "date": "2024-11-08",
+                    "description": "Monthly contribution",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "5",
+                    "contributor_name": "Carlos Mendoza",
+                    "amount": "500.00",
+                    "date": "2024-11-10",
+                    "description": "Monthly contribution",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "6",
+                    "contributor_name": "bsit3a",
+                    "amount": "4000.00",
+                    "date": "2025-12-01",
+                    "description": "for instramural",
+                    "recorded_by": "2",
+                    "created_at": "2025-12-01 08:11:12"
+                }
+            ]
+        },
+        "disbursements": {
+            "record_count": 4,
+            "data": [
+                {
+                    "id": "1",
+                    "expense_description": "IT Week supplies and materials",
+                    "amount": "800.00",
+                    "date": "2024-11-10",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "2",
+                    "expense_description": "Printing and documentation",
+                    "amount": "350.00",
+                    "date": "2024-11-12",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "3",
+                    "expense_description": "Event venue rental",
+                    "amount": "1200.00",
+                    "date": "2024-11-15",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                },
+                {
+                    "id": "4",
+                    "expense_description": "Food and refreshments",
+                    "amount": "450.00",
+                    "date": "2024-11-18",
+                    "recorded_by": "1",
+                    "created_at": "2025-11-29 22:14:14"
+                }
+            ]
+        },
+        "backups": {
+            "record_count": 2,
+            "data": [
+                {
+                    "id": "1",
+                    "backup_file": "cics_backup_2025-11-29_15-16-28.sql",
+                    "backup_date": "2025-11-29 22:16:29",
+                    "performed_by": "2"
+                },
+                {
+                    "id": "2",
+                    "backup_file": "cics_backup_2025-12-01_01-11-33.sql",
+                    "backup_date": "2025-12-01 08:11:33",
+                    "performed_by": "2"
+                }
+            ]
+        }
+    },
+    "database_structure": {
+        "users": [
+            {
+                "Field": "id",
+                "Type": "int(11)",
+                "Null": "NO",
+                "Key": "PRI",
+                "Default": null,
+                "Extra": "auto_increment"
+            },
+            {
+                "Field": "full_name",
+                "Type": "varchar(100)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "username",
+                "Type": "varchar(50)",
+                "Null": "NO",
+                "Key": "UNI",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "password",
+                "Type": "varchar(255)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "role",
+                "Type": "enum('admin','officer','adviser','student')",
+                "Null": "YES",
+                "Key": "",
+                "Default": "admin",
+                "Extra": ""
+            },
+            {
+                "Field": "created_at",
+                "Type": "timestamp",
+                "Null": "NO",
+                "Key": "",
+                "Default": "current_timestamp()",
+                "Extra": ""
+            }
+        ],
+        "collections": [
+            {
+                "Field": "id",
+                "Type": "int(11)",
+                "Null": "NO",
+                "Key": "PRI",
+                "Default": null,
+                "Extra": "auto_increment"
+            },
+            {
+                "Field": "contributor_name",
+                "Type": "varchar(100)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "amount",
+                "Type": "decimal(10,2)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "date",
+                "Type": "date",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "description",
+                "Type": "text",
+                "Null": "YES",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "recorded_by",
+                "Type": "int(11)",
+                "Null": "YES",
+                "Key": "MUL",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "created_at",
+                "Type": "timestamp",
+                "Null": "NO",
+                "Key": "",
+                "Default": "current_timestamp()",
+                "Extra": ""
+            }
+        ],
+        "disbursements": [
+            {
+                "Field": "id",
+                "Type": "int(11)",
+                "Null": "NO",
+                "Key": "PRI",
+                "Default": null,
+                "Extra": "auto_increment"
+            },
+            {
+                "Field": "expense_description",
+                "Type": "varchar(200)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "amount",
+                "Type": "decimal(10,2)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "date",
+                "Type": "date",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "recorded_by",
+                "Type": "int(11)",
+                "Null": "YES",
+                "Key": "MUL",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "created_at",
+                "Type": "timestamp",
+                "Null": "NO",
+                "Key": "",
+                "Default": "current_timestamp()",
+                "Extra": ""
+            }
+        ],
+        "backups": [
+            {
+                "Field": "id",
+                "Type": "int(11)",
+                "Null": "NO",
+                "Key": "PRI",
+                "Default": null,
+                "Extra": "auto_increment"
+            },
+            {
+                "Field": "backup_file",
+                "Type": "varchar(255)",
+                "Null": "NO",
+                "Key": "",
+                "Default": null,
+                "Extra": ""
+            },
+            {
+                "Field": "backup_date",
+                "Type": "timestamp",
+                "Null": "NO",
+                "Key": "",
+                "Default": "current_timestamp()",
+                "Extra": ""
+            },
+            {
+                "Field": "performed_by",
+                "Type": "int(11)",
+                "Null": "YES",
+                "Key": "MUL",
+                "Default": null,
+                "Extra": ""
+            }
+        ]
+    },
+    "summary": {
+        "total_collections": "6",
+        "total_disbursements": "4",
+        "total_users": "2",
+        "total_backups": "2",
+        "total_collections_amount": "6500.00",
+        "total_disbursements_amount": "2800.00",
+        "current_balance": 3700
+    }
+}
